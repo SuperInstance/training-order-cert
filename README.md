@@ -110,4 +110,8 @@ Composes published registry versions only:
 - `honest-core` 0.1.2
 
 MSRV 1.70. `#![forbid(unsafe_code)]`. No other third-party dependencies.
-License: MIT OR Apache-2.0. Not published to crates.io (`publish = false`).
+License: MIT OR Apache-2.0. Published to crates.io as `training-order-cert` 0.1.0.
+
+## License
+
+MIT OR Apache-2.0, at your option. See `LICENSE-MIT` and `LICENSE-APACHE`.

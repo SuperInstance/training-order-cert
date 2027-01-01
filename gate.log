@@ -1,0 +1,105 @@
+ROOTGATE training-order-cert msrv=1.70.0 feat=none src=/home/proart/tmp/prose-sweep-training-order-cert/candidate
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+38ca3256b8fbb70fcd173884dc9a426bc8caffc88344ee31d47a150819e5b7ea  PRE-REGISTRATION.md
+=== stable_test
+   Compiling honest-core v0.1.2
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling origin-receipt v0.1.0
+   Compiling training-order-cert v0.1.1 (/home/proart/tmp/rootgate/training-order-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.10s
+     Running unittests src/lib.rs (target/debug/deps/training_order_cert-e0966eeeb6c331b2)
+
+running 7 tests
+test journal::tests::backdated_batch_is_refused ... ok
+test schedule::tests::batch_digest_binds_order_and_step ... ok
+test journal::tests::clean_committed_order_passes ... ok
+test journal::tests::reordered_claim_is_refused ... ok
+test verdict::tests::only_order_committed_accepts ... ok
+test schedule::tests::zero_denominator_is_refused ... ok
+test schedule::tests::encoding_is_deterministic_and_order_sensitive ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-cf174a193af57205)
+
+running 9 tests
+test k1_late_commitment_is_confabulated ... ok
+test k_backdate_backdated_receipt_is_refused ... ok
+test k3_mutated_schedule_fails_digest_check ... ok
+test k4_fabricated_accusation_is_order_drift_never_committed ... ok
+test k_clean_committed_order_passes ... ok
+test no_commitment_is_named ... ok
+test k_reorder_reordered_example_set_is_refused ... ok
+test pre_registration_hash_is_frozen ... ok
+test k2_reordered_journal_names_first_divergent_step ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests training_order_cert
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 101) ... ok
+test src/lib.rs - (line 23) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling honest-core v0.1.2
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling origin-receipt v0.1.0
+   Compiling training-order-cert v0.1.1 (/home/proart/tmp/rootgate/training-order-cert)
+    Finished test [unoptimized + debuginfo] target(s) in 2.27s
+     Running unittests src/lib.rs (target/debug/deps/training_order_cert-4a0e924c36f21241)
+
+running 7 tests
+test schedule::tests::batch_digest_binds_order_and_step ... ok
+test journal::tests::backdated_batch_is_refused ... ok
+test journal::tests::clean_committed_order_passes ... ok
+test schedule::tests::encoding_is_deterministic_and_order_sensitive ... ok
+test schedule::tests::zero_denominator_is_refused ... ok
+test verdict::tests::only_order_committed_accepts ... ok
+test journal::tests::reordered_claim_is_refused ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-83b01c3a82f4d88c)
+
+running 9 tests
+test k1_late_commitment_is_confabulated ... ok
+test k2_reordered_journal_names_first_divergent_step ... ok
+test k4_fabricated_accusation_is_order_drift_never_committed ... ok
+test k3_mutated_schedule_fails_digest_check ... ok
+test k_backdate_backdated_receipt_is_refused ... ok
+test k_clean_committed_order_passes ... ok
+test no_commitment_is_named ... ok
+test pre_registration_hash_is_frozen ... ok
+test k_reorder_reordered_example_set_is_refused ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests training_order_cert
+
+running 2 tests
+test src/lib.rs - (line 23) ... ok
+test src/lib.rs - ReadmeDoctests (line 101) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.2
+    Checking weight-journal v0.1.2
+    Checking receipt-ledger v0.1.0
+    Checking origin-receipt v0.1.0
+    Checking training-order-cert v0.1.1 (/home/proart/tmp/rootgate/training-order-cert)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.65s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY training-order-cert feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

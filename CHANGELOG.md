@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2027-01-01
+
+Prose-hygiene patch: correct the stale README "Not published to crates.io"
+line to publication truth (0.1.0 is live on crates.io). Behavior-preserving:
+src/ and tests/ byte-identical to 0.1.0; no dependency, license, or lock-format
+change.
+
 ## 0.1.0 — 2026-12-31
 
 First release of the training-order commitment certificate.
