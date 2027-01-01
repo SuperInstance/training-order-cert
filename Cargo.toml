@@ -1,0 +1,24 @@
+[package]
+name = "training-order-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Pre-registered training-example-order commitments with per-step batch receipts; catches post-hoc fabricated provenance via the origin-receipt lateness oracle. Certifies the commitment, not the statistical test."
+repository = "https://github.com/SuperInstance/training-order-cert"
+readme = "README.md"
+keywords = ["provenance", "training", "receipts", "commitment", "reproducibility"]
+categories = ["cryptography", "algorithms"]
+
+[dependencies]
+origin-receipt = "0.1.0"
+receipt-ledger = "0.1.0"
+honest-core = "0.1.2"
+
+[lib]
+name = "training_order_cert"
+path = "src/lib.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
